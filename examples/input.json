@@ -1,0 +1,12 @@
+{
+  "samples": [
+    {
+      "reference_ms": 0,
+      "device_ms": 10
+    },
+    {
+      "reference_ms": 1000000,
+      "device_ms": 1000020
+    }
+  ]
+}

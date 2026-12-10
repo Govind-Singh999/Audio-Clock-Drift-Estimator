@@ -1,0 +1,7 @@
+{
+  "samples": 2,
+  "drift_ppm": 10.0,
+  "start_offset_ms": 10,
+  "end_offset_ms": 20,
+  "offset_range_ms": 10
+}
